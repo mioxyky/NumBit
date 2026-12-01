@@ -1,63 +1,74 @@
 # 🌐 NumBit
 
-**NumBit** est une boîte à outils réseau tout-en-un écrite en Python et spécialement conçue pour les calculatrices **NumWorks** (compatible avec la bibliothèque standard MicroPython). 
+**NumBit** est une boîte à outils réseau écrite en Python et conçue principalement pour les calculatrices **NumWorks**. Elle regroupe plusieurs outils pratiques pour les conversions binaires et les calculs d'adressage IPv4.
 
-> 💡 *À la base, j'ai développé ce script pour mon usage perso en cours et surtout pendant les **évaluations**, afin d'aller beaucoup plus vite sur les conversions binaires et de vérifier mes calculs d'adressage IP sans perdre de temps.*
-
-Il est idéal pour les étudiants (SNT, NSI, BTS SIO, BUT R&T...) qui souhaitent vérifier rapidement leurs calculs d'adressage IPv4 et de sous-réseaux directement sur leur calculatrice.
+Le projet peut être utile aux étudiants qui souhaitent s'entraîner ou vérifier leurs calculs de réseau (SNT, NSI, BTS SIO, BUT R&T…).
 
 ---
 
 ## ✨ Fonctionnalités
 
-Le script propose un menu interactif composé de **5 modules** :
+NumBit propose un menu interactif composé de **5 modules** :
 
-1. **Conversion Décimal ↔ Binaire**
-   * Convertit un nombre simple (affichage brut et sur 8 bits).
-   * Convertit automatiquement une adresse IPv4 ou un masque complet (format décimal pointé ↔ 32 bits avec ou sans points).
-2. **Conversion CIDR ↔ Masque**
-   * Passe d'une notation CIDR (ex: `/24` ou `24`) au masque décimal et binaire, et inversement.
-3. **Analyse complète d'une IP/CIDR**
-   * Détermine si l'adresse est **Publique** ou **Privée** (RFC 1918).
-   * Affiche l'IP en binaire, le masque, l'adresse réseau, l'adresse de broadcast, la plage d'hôtes utilisables et le nombre total d'hôtes ($2^n - 2$).
-4. **Fiche mémo des Classes IP (A à E)**
-   * Rappel rapide des plages d'adresses, des plages privées associées et du nombre d'hôtes par défaut.
-5. **Calculateur de Sous-Réseaux (Subnetting FLSM)**
-   * Calcule le nombre de bits empruntés, le nouveau CIDR, le nouveau masque et liste chaque sous-réseau (adresse réseau, plage utilisable, broadcast) avec pagination adaptée à l'écran de la NumWorks.
+1. **Conversion décimal ↔ binaire**
+   - Conversion d'un nombre en binaire, avec affichage sur 8 bits.
+   - Conversion d'une adresse IPv4 ou d'un masque entre décimal pointé et binaire.
+2. **Conversion CIDR ↔ masque**
+   - Conversion d'une notation CIDR (ex. `/24`) en masque décimal et binaire, et inversement.
+3. **Analyse d'une adresse IP/CIDR**
+   - Identification des adresses privées (RFC 1918) et publiques.
+   - Affichage de l'adresse réseau, du broadcast, de la plage d'hôtes et du nombre d'hôtes.
+4. **Fiche mémo des classes IP**
+   - Rappel des plages des classes A à E et des plages privées associées.
+5. **Calcul de sous-réseaux (FLSM)**
+   - Calcul des bits empruntés, du nouveau CIDR, du masque et des sous-réseaux.
 
 ---
 
-## 📲 Installation sur NumWorks
+## 📲 Installation
 
-1. Télécharge le fichier `numbit.py` depuis ce dépôt.
-2. Rends-toi sur le site officiel [://numworks.com](https://://numworks.com/) et connecte-toi à ton compte.
-3. Va dans l'onglet **Scripts Python** > **Ajouter un script** et importe le fichier (ou copie-colle le code).
-4. Branche ta calculatrice NumWorks en USB à ton ordinateur et clique sur **Envoyer sur ma calculatrice**.
+Tu veux installer NumBit sur ta calculatrice ? Consulte le guide détaillé :
+
+**➡️ [Lire le guide d'installation complet](INSTALL.md)**
+
+Il explique comment récupérer le script, l'ajouter à ton compte NumWorks, l'envoyer sur ta calculatrice et résoudre les problèmes courants.
 
 ---
 
 ## 🚀 Utilisation
 
-1. Sur ta NumWorks, ouvre l'application **Python**.
-2. Sélectionne `numbit.py` et appuie sur **OK** (ou **Exécuter le script**).
-3. Choisis l'option souhaitée à l'aide du pavé numérique (`1` à `5`, ou `0` pour quitter).
+1. Ouvre l'application **Python** sur ta calculatrice NumWorks.
+2. Sélectionne le script **NumBit**.
+3. Lance-le, puis choisis une fonctionnalité dans le menu en saisissant son numéro.
 
-### Exemples de saisies acceptées
+### Exemples de saisies
 
-* **Option 1 (Conversions) :** `192.168.1.1`, `11000000.10101000.00000001.00000001`, `42`, `101010`
-* **Option 2 (CIDR/Masque) :** `/24`, `24`, `255.255.255.0`
-* **Option 3 (Analyse) :** `172.16.45.12/20`
-* **Option 5 (Subnetting) :** Réseau `192.168.10.0/24` avec `4` sous-réseaux.
+- **Conversions :** `192.168.1.1`, `42`, `101010`
+- **CIDR / masque :** `/24`, `24`, `255.255.255.0`
+- **Analyse IP :** `172.16.45.12/20`
+- **Sous-réseaux :** réseau `192.168.10.0/24` avec `4` sous-réseaux.
 
 ---
 
 ## 🛠️ Compatibilité
 
-* **Calculatrices :** NumWorks (Epsilon / Omega / Upsilon)
-* **PC :** Fonctionne également avec Python 3 sans aucune dépendance externe (`python3 numbit.py`).
+- **Calculatrices :** NumWorks (selon la version du logiciel et la compatibilité MicroPython).
+- **Ordinateur :** Python 3, sans dépendance externe.
+
+Pour lancer le script sur un ordinateur, télécharge [`scrypt.py`](scrypt.py), ouvre un terminal dans son dossier et exécute :
+
+```bash
+python3 scrypt.py
+```
+
+Sous Windows, tu peux également utiliser :
+
+```bash
+py scrypt.py
+```
 
 ---
 
 ## 📄 Licence
 
-Ce projet est libre d'utilisation et de modification pour un usage personnel ou éducatif.
+NumBit est distribué sous licence **MIT**. Tu peux consulter les conditions dans le fichier [LICENSE](LICENSE).
