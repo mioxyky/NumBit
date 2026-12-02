@@ -138,7 +138,7 @@ def subnetting():
 
 def menu():
   while True:
-    print("\n=== TP RESEAU ===")
+    print("\n=== NumBit ===")
     print("1. Conv. Nb / IP / Masq")
     print("2. CIDR <-> Masque")
     print("3. Analyser IP/CIDR")
