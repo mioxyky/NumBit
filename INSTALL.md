@@ -69,7 +69,7 @@ NumBit devrait maintenant être disponible dans l'application Python de ta calcu
 Le menu principal s'affiche :
 
 ```text
-=== TP RESEAU ===
+=== NumBit ===
 1. Conv. Nb / IP / Masq
 2. CIDR <-> Masque
 3. Analyser IP/CIDR
