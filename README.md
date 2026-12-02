@@ -1,74 +1,60 @@
 # 🌐 NumBit
 
-**NumBit** est une boîte à outils réseau écrite en Python et conçue principalement pour les calculatrices **NumWorks**. Elle regroupe plusieurs outils pratiques pour les conversions binaires et les calculs d'adressage IPv4.
+**NumBit** est une boîte à outils réseau écrite en Python pour les calculatrices **NumWorks**. Elle regroupe des outils de conversion binaire, d'analyse IPv4 et de calcul de sous-réseaux.
 
-Le projet peut être utile aux étudiants qui souhaitent s'entraîner ou vérifier leurs calculs de réseau (SNT, NSI, BTS SIO, BUT R&T…).
-
----
+Les scripts sont disponibles en plusieurs langues. Chaque fichier est autonome : choisis simplement ta langue et transfère le script sur ta calculatrice.
 
 ## ✨ Fonctionnalités
 
-NumBit propose un menu interactif composé de **5 modules** :
+- Conversion décimal ↔ binaire et IPv4 ↔ binaire
+- Conversion CIDR ↔ masque
+- Analyse d'une adresse IP/CIDR (réseau, broadcast, plage d'hôtes)
+- Fiche mémo des classes IP
+- Calcul de sous-réseaux (FLSM)
 
-1. **Conversion décimal ↔ binaire**
-   - Conversion d'un nombre en binaire, avec affichage sur 8 bits.
-   - Conversion d'une adresse IPv4 ou d'un masque entre décimal pointé et binaire.
-2. **Conversion CIDR ↔ masque**
-   - Conversion d'une notation CIDR (ex. `/24`) en masque décimal et binaire, et inversement.
-3. **Analyse d'une adresse IP/CIDR**
-   - Identification des adresses privées (RFC 1918) et publiques.
-   - Affichage de l'adresse réseau, du broadcast, de la plage d'hôtes et du nombre d'hôtes.
-4. **Fiche mémo des classes IP**
-   - Rappel des plages des classes A à E et des plages privées associées.
-5. **Calcul de sous-réseaux (FLSM)**
-   - Calcul des bits empruntés, du nouveau CIDR, du masque et des sous-réseaux.
+## 🌍 Langues disponibles
 
----
+| Langue | Fichier |
+|---|---|
+| Français | [numbit-fr.py](src/numbit-fr.py) |
+| English | [numbit-en.py](src/numbit-en.py) |
+| Deutsch | [numbit-de.py](src/numbit-de.py) |
+| Español | [numbit-es.py](src/numbit-es.py) |
+| Italiano | [numbit-it.py](src/numbit-it.py) |
+| Nederlands | [numbit-nl.py](src/numbit-nl.py) |
+| Português | [numbit-pt.py](src/numbit-pt.py) |
 
 ## 📲 Installation
 
-Tu veux installer NumBit sur ta calculatrice ? Consulte le guide détaillé :
+1. Choisis le fichier correspondant à ta langue dans le dossier [src](src/).
+2. Ouvre le fichier, puis clique sur **Raw**.
+3. Copie tout le code.
+4. Colle-le dans un nouveau script Python sur [NumWorks](https://www.numworks.com/).
+5. Envoie le script sur ta calculatrice.
 
-**➡️ [Lire le guide d'installation complet](INSTALL.md)**
-
-Il explique comment récupérer le script, l'ajouter à ton compte NumWorks, l'envoyer sur ta calculatrice et résoudre les problèmes courants.
-
----
+Pour les étapes détaillées et le dépannage, consulte le **[guide d'installation](INSTALL.md)**.
 
 ## 🚀 Utilisation
 
-1. Ouvre l'application **Python** sur ta calculatrice NumWorks.
-2. Sélectionne le script **NumBit**.
-3. Lance-le, puis choisis une fonctionnalité dans le menu en saisissant son numéro.
-
-### Exemples de saisies
-
-- **Conversions :** `192.168.1.1`, `42`, `101010`
-- **CIDR / masque :** `/24`, `24`, `255.255.255.0`
-- **Analyse IP :** `172.16.45.12/20`
-- **Sous-réseaux :** réseau `192.168.10.0/24` avec `4` sous-réseaux.
-
----
+Ouvre l'application **Python** de ta NumWorks, sélectionne le script NumBit et exécute-le. Le menu te permet ensuite de choisir l'outil souhaité.
 
 ## 🛠️ Compatibilité
 
 - **Calculatrices :** NumWorks (selon la version du logiciel et la compatibilité MicroPython).
 - **Ordinateur :** Python 3, sans dépendance externe.
 
-Pour lancer le script sur un ordinateur, télécharge [`scrypt.py`](scrypt.py), ouvre un terminal dans son dossier et exécute :
+Pour lancer le script français sur un ordinateur :
 
 ```bash
-python3 scrypt.py
+python3 src/numbit-fr.py
 ```
 
-Sous Windows, tu peux également utiliser :
+Sous Windows :
 
 ```bash
-py scrypt.py
+py src/numbit-fr.py
 ```
-
----
 
 ## 📄 Licence
 
-NumBit est distribué sous licence **MIT**. Tu peux consulter les conditions dans le fichier [LICENSE](LICENSE).
+NumBit est distribué sous licence **MIT**. Consulte le fichier [LICENSE](LICENSE).
