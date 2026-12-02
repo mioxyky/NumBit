@@ -1,20 +1,20 @@
 # 🌐 NumBit
 
-**NumBit** est une boîte à outils réseau écrite en Python pour les calculatrices **NumWorks**. Elle regroupe des outils de conversion binaire, d'analyse IPv4 et de calcul de sous-réseaux.
+**NumBit** is a networking toolkit written in Python, designed for **NumWorks** calculators. It brings together tools for binary conversion, IPv4 analysis, and subnet calculations.
 
-Les scripts sont disponibles en plusieurs langues. Chaque fichier est autonome : choisis simplement ta langue et transfère le script sur ta calculatrice.
+The scripts are available in multiple languages. Each file is standalone: simply choose your language and transfer the script to your calculator.
 
-## ✨ Fonctionnalités
+## ✨ Features
 
-- Conversion décimal ↔ binaire et IPv4 ↔ binaire
-- Conversion CIDR ↔ masque
-- Analyse d'une adresse IP/CIDR (réseau, broadcast, plage d'hôtes)
-- Fiche mémo des classes IP
-- Calcul de sous-réseaux (FLSM)
+- Decimal ↔ binary and IPv4 ↔ binary conversion
+- CIDR ↔ subnet mask conversion
+- IP/CIDR address analysis (network, broadcast, host range)
+- IP classes reference sheet
+- Subnet calculation (FLSM)
 
-## 🌍 Langues disponibles
+## 🌍 Available languages
 
-| Langue | Fichier |
+| Language | File |
 |---|---|
 | Français | [numbit-fr.py](src/numbit-fr.py) |
 | English | [numbit-en.py](src/numbit-en.py) |
@@ -26,35 +26,29 @@ Les scripts sont disponibles en plusieurs langues. Chaque fichier est autonome :
 
 ## 📲 Installation
 
-1. Choisis le fichier correspondant à ta langue dans le dossier [src](src/).
-2. Ouvre le fichier, puis clique sur **Raw**.
-3. Copie tout le code.
-4. Colle-le dans un nouveau script Python sur [NumWorks](https://www.numworks.com/).
-5. Envoie le script sur ta calculatrice.
+For installation instructions, see the **[installation guide](INSTALL.md)**.
 
-Pour les étapes détaillées et le dépannage, consulte le **[guide d'installation](INSTALL.md)**.
+## 🚀 Usage
 
-## 🚀 Utilisation
+Open the **Python** app on your NumWorks calculator, select the NumBit script, and run it. The main menu lets you choose the tool you want to use.
 
-Ouvre l'application **Python** de ta NumWorks, sélectionne le script NumBit et exécute-le. Le menu te permet ensuite de choisir l'outil souhaité.
+## 🛠️ Compatibility
 
-## 🛠️ Compatibilité
+- **Calculators:** NumWorks (depending on the software version and MicroPython compatibility).
+- **Computers:** Python 3, no external dependencies required.
 
-- **Calculatrices :** NumWorks (selon la version du logiciel et la compatibilité MicroPython).
-- **Ordinateur :** Python 3, sans dépendance externe.
-
-Pour lancer le script français sur un ordinateur :
+To run the French version on a computer:
 
 ```bash
 python3 src/numbit-fr.py
 ```
 
-Sous Windows :
+On Windows:
 
 ```bash
 py src/numbit-fr.py
 ```
 
-## 📄 Licence
+## 📄 License
 
-NumBit est distribué sous licence **MIT**. Consulte le fichier [LICENSE](LICENSE).
+NumBit is distributed under the **MIT License**. See the [LICENSE](LICENSE) file.
