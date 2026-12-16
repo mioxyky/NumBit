@@ -42,10 +42,28 @@ def est_privee(o):
     return True
   return False
 
+def cidr_par_defaut(ip):
+  premier_octet = int(ip.split(".")[0])
+  if 1 <= premier_octet <= 126:
+    return 8
+  elif 128 <= premier_octet <= 191:
+    return 16
+  elif 192 <= premier_octet <= 223:
+    return 24
+  else:
+    raise ValueError("Clase no válida")
+
 def analyser(ip_cidr):
   try:
-    ip, c = ip_cidr.split("/")
-    c = int(c)
+    ip_cidr = ip_cidr.strip()
+    if "/" in ip_cidr:
+      ip, c = ip_cidr.split("/")
+      c = int(c)
+    else:
+      ip = ip_cidr
+      c = cidr_par_defaut(ip)
+      print("CIDR auto:", "/" + str(c))
+      
     m_dec, m_bin = cidr_masque(c)
     ip_o = [int(x) for x in ip.split(".")]
     m_o = [int(x) for x in m_dec.split(".")]
@@ -98,10 +116,16 @@ def ip_vers_int(ip):
 
 def subnetting():
   try:
-    ent = input("Red/CIDR: ")
+    ent = input("Red/CIDR: ").strip()
     nb_sr = int(input("Número de subredes: "))
-    ip, c = ent.split("/")
-    c = int(c)
+    
+    if "/" in ent:
+      ip, c = ent.split("/")
+      c = int(c)
+    else:
+      ip = ent
+      c = cidr_par_defaut(ip)
+      print("CIDR auto      : /" + str(c))
     
     bits = 0
     while (2 ** bits) < nb_sr:
